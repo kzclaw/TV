@@ -6,7 +6,6 @@ KzTv 把多个公开的视频采集接口聚合到一处：站内搜索 → 浏�
 站点**只做搜索与跳转**，不存储、不上传、不转存任何视频文件；视频由浏览器直接向源站请求。
 
 - 站名：KzTv
-- 域名：https://tv.kwokzit.info
 - 协议：GNU Affero General Public License v3.0 或更高版本
 
 ---
